@@ -27,11 +27,11 @@ Focused on production-grade AI systems, RAG pipelines, and high-performance rend
 
 # 💼 Experience  
 
-### Software Engineer (AI) — Folia  
+### Software Engineer  — Folia  
 
 ### Software Developer — Indiana University Bloomington  
 
-### Software/Data Engineer - Technomore Solutions Pvt Ltd
+### Software Devloper - Technomore Solutions Pvt Ltd
 
 ---
 
