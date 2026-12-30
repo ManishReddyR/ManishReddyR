@@ -1,6 +1,6 @@
 <p align="center">
   <h1 align="center">Hi 👋, I'm Manish Reddy Rakasi</h1>
-  <h3 align="center">🚀 Software Engineer (AI) | 🎓 Master's Student @ Indiana University Bloomington</h3>
+  <h3 align="center">Software Engineer @ Folia | Full-Stack & Cross-Platform Development | SDET & Test Automation | Applied AI, LLM Agents, RAG & MCP | M.S. Indiana University</h3>
 </p>
 
 <p align="center">
@@ -12,16 +12,14 @@
 
 ---
 
-## 🧠 About Me  
+## About Me  
 
 <p align="center">
-I build intelligent, scalable systems at the intersection of  
-<b>Software Engineering, Applied Machine Learning, and Visualization Systems.</b>
+I build reliable software across the full development lifecycle — from designing and implementing full-stack applications and backend services to automating quality, optimizing performance, and integrating AI-powered capabilities.
 </p>
 
 <p align="center">
-Focused on production-grade AI systems, RAG pipelines, and high-performance rendering architectures.
-</p>
+Currently, I'm a Software Engineer at Folia, working on cross-platform applications for Web, iOS, and Android. I hold an M.S. in Intelligent Systems Engineering from Indiana University Bloomington.</p>
 
 ---
 
