@@ -42,8 +42,8 @@ I hold an **M.S. in Intelligent Systems Engineering from Indiana University Bloo
 
 ### Software Developer — Indiana University Bloomington
 
-- Contributed to high-performance scientific visualization using WebGPU and OpenGL.
-- Developed Python-based data processing and analytics workflows and optimized SQL queries.
+- Developed GPU-accelerated scientific visualization applications using WebGPU, WebGL, and OpenGL.
+- Migrated OpenGL rendering systems to WebGPU, improving performance and cross-platform compatibility.
 
 ### Software Developer — Technomore Solutions Pvt. Ltd.
 
